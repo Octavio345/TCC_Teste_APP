@@ -1,0 +1,155 @@
+.input-wrapper {
+  margin-bottom: 25px;
+  width: 100%;
+  position: relative;
+}
+
+.input-container {
+  position: relative;
+  border-radius: 25px;
+  border: 2px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  min-height: 65px;
+  transition: all 0.3s ease;
+}
+
+.input-container.focused {
+  border-color: #FFD700;
+  background: rgba(255, 215, 0, 0.1);
+  box-shadow: 0 4px 20px rgba(255, 215, 0, 0.3);
+}
+
+.input-icon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: rgba(255, 255, 255, 0.4);
+  z-index: 2;
+  transition: color 0.3s ease;
+}
+
+.input-icon.focused {
+  color: #FFD700;
+}
+
+.input-field-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 65px;
+  padding: 0 15px;
+}
+
+.input-field {
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 17px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  outline: none;
+  padding-left: 30px;
+  padding-top: 15px; /* Mantém o espaço para o label */
+  z-index: 1;
+}
+
+.input-field.with-icon {
+  padding-left: 50px;
+}
+
+.input-field::placeholder {
+  color: rgba(255, 255, 255, 0.2);
+}
+
+.input-label {
+  position: absolute;
+  left: 45px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.6);
+  transition: all 0.3s ease;
+  pointer-events: none;
+  z-index: 1;
+  transform-origin: left center;
+  line-height: 1;
+}
+
+/* Quando o label está focado ou tem valor, sobe para cima */
+.input-label.focused {
+  transform: translateY(-28px) scale(0.85); /* AJUSTADO: de -32px para -28px (mais baixo) */
+  color: #FFD700;
+}
+
+/* Ajuste para quando não tem ícone */
+.input-field:not(.with-icon) + .input-label,
+.input-field:not(.with-icon) ~ .input-label {
+  left: 15px;
+}
+
+/* Ajuste para o campo com valor sem foco */
+.input-field:not(:placeholder-shown) + .input-label {
+  transform: translateY(-28px) scale(0.85); /* AJUSTADO: de -32px para -28px */
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.eye-button {
+  background: transparent;
+  border: none;
+  color: rgba(255, 255, 255, 0.4);
+  cursor: pointer;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  transition: color 0.3s ease;
+  z-index: 2;
+}
+
+.eye-button:hover {
+  color: #FFD700;
+}
+
+.focus-line {
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #FFD700, #FFA500, #FFD700);
+  border-radius: 0 0 25px 25px;
+  animation: shimmer 2s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    opacity: 0;
+    transform: translateX(-100%);
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .input-field {
+    font-size: 16px;
+    padding-top: 13px;
+  }
+  
+  .input-label {
+    font-size: 15px;
+  }
+  
+  .input-label.focused {
+    transform: translateY(-26px) scale(0.85); /* AJUSTADO no mobile também */
+  }
+}

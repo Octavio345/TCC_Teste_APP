@@ -1,0 +1,442 @@
+/* src/pages/Login.css */
+.login-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.login-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.5), rgba(0,0,0,0.95));
+  overflow-y: auto;
+}
+
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 20px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.logo-container {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.logo-blur {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  border-radius: 50px;
+  display: inline-block;
+}
+
+.logo-wrapper {
+  margin-bottom: 10px;
+}
+
+.logo-gradient {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #FFD700, #FFA500);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  box-shadow: 0 4px 20px #FFD700;
+}
+
+.logo-emoji {
+  font-size: 50px;
+}
+
+.logo-text {
+  font-size: 32px;
+  color: #FFD700;
+  font-weight: bold;
+  margin: 10px 0;
+  letter-spacing: 2px;
+  text-shadow: 0 0 20px rgba(255,215,0,0.5);
+}
+
+.logo-decoration {
+  width: 60px;
+  height: 3px;
+  margin: 0 auto;
+}
+
+.logo-line {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, #FFD700, transparent);
+  border-radius: 2px;
+}
+
+.login-card {
+  border-radius: 40px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(255,215,0,0.3);
+}
+
+.card-blur {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  position: relative;
+}
+
+.card-gradient {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(255,215,0,0.15), transparent);
+  pointer-events: none;
+}
+
+.welcome-text {
+  font-size: 28px;
+  color: white;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  font-size: 16px;
+  color: rgba(255,255,255,0.7);
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.form-container {
+  width: 100%;
+}
+
+.options-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.remember-container {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  color: rgba(255,255,255,0.8);
+}
+
+.checkbox {
+  width: 18px;
+  height: 18px;
+  margin-right: 8px;
+  cursor: pointer;
+  accent-color: #FFD700;
+}
+
+.remember-text {
+  font-size: 14px;
+}
+
+.forgot-button {
+  background: none;
+  border: none;
+  color: #FFD700;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.forgot-button:hover {
+  color: #FFA500;
+}
+
+.separator {
+  display: flex;
+  align-items: center;
+  margin: 25px 0;
+}
+
+.separator-line {
+  flex: 1;
+  height: 1px;
+  background: rgba(255,255,255,0.2);
+}
+
+.separator-text {
+  color: rgba(255,255,255,0.5);
+  margin: 0 15px;
+  font-size: 14px;
+}
+
+.social-container {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.social-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+.social-gradient {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease;
+}
+
+.social-gradient:hover {
+  transform: scale(1.1);
+}
+
+.social-gradient.facebook {
+  background: linear-gradient(135deg, #4267B2, #344e86);
+}
+
+.social-gradient.google {
+  background: linear-gradient(135deg, #DB4437, #B33B2F);
+}
+
+.social-gradient.twitter {
+  background: linear-gradient(135deg, #1DA1F2, #0D8ECF);
+}
+
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 25px;
+}
+
+.footer-text {
+  color: rgba(255,255,255,0.7);
+  font-size: 16px;
+}
+
+.register-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+.register-gradient {
+  background: linear-gradient(90deg, #FFD700, #FFA500);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: bold;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+  transition: opacity 0.3s ease;
+}
+
+.register-gradient:hover {
+  opacity: 0.8;
+}
+
+/* Scrollbar personalizada */
+.login-overlay::-webkit-scrollbar {
+  width: 8px;
+}
+
+.login-overlay::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.login-overlay::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #FFD700, #FFA500);
+  border-radius: 4px;
+}
+
+.login-overlay::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(135deg, #FFA500, #FFD700);
+}
+.logo-image {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.logo-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 10px;
+}
+/* Botão Voltar para Intro (opcional) */
+.login-back-to-intro {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 2px solid #FFD700;
+  color: #FFD700;
+  padding: 12px 20px;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 1000;
+  font-weight: 500;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.login-back-to-intro:hover {
+  background: #FFD700;
+  color: #000;
+  transform: translateX(-5px);
+  box-shadow: 0 0 20px #FFD700;
+}
+
+@media (max-width: 768px) {
+  .login-back-to-intro {
+    top: 10px;
+    left: 10px;
+    padding: 10px;
+    border-radius: 50%;
+  }
+  
+  .login-back-to-intro span {
+    display: none;
+  }
+}
+/* Botão Voltar para Intro */
+.login-back-to-intro {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 2px solid #FFD700;
+  color: #FFD700;
+  padding: 12px 20px;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 1000;
+  font-weight: 500;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  animation: slideInLeft 0.5s ease;
+}
+
+.login-back-to-intro:hover {
+  background: #FFD700;
+  color: #000;
+  transform: translateX(-5px);
+  box-shadow: 0 0 20px #FFD700;
+}
+
+.login-back-to-intro:hover svg {
+  transform: translateX(-3px);
+}
+
+.login-back-to-intro svg {
+  transition: transform 0.3s ease;
+}
+
+/* Tooltip personalizado */
+.login-back-to-intro[title]:hover::after {
+  content: attr(title);
+  position: absolute;
+  bottom: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.8);
+  color: #FFD700;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  white-space: nowrap;
+  z-index: 1001;
+  border: 1px solid #FFD700;
+}
+
+/* Responsividade para o botão voltar */
+@media (max-width: 768px) {
+  .login-back-to-intro {
+    top: 10px;
+    left: 10px;
+    padding: 10px;
+    border-radius: 50%;
+  }
+  
+  .login-back-to-intro span {
+    display: none; /* Esconde o texto em mobile */
+  }
+  
+  .login-back-to-intro[title]:hover::after {
+    content: attr(title);
+    bottom: -30px;
+    left: 0;
+    transform: none;
+    white-space: nowrap;
+  }
+}
+
+/* Animação de entrada */
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Ajuste para não sobrepor o conteúdo em telas pequenas */
+@media (max-width: 480px) {
+  .login-back-to-intro {
+    top: 5px;
+    left: 5px;
+  }
+  
+  .login-container {
+    padding-top: 60px; /* Dá espaço para o botão */
+  }
+}
